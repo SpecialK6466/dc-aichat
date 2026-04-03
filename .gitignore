@@ -1,0 +1,8 @@
+# Build outputs
+*.elf
+*.o
+*.img
+
+# Romdisk secrets and large generated files
+romdisk/apikey.txt
+romdisk/cacert.pem
